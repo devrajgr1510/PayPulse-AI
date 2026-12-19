@@ -1,0 +1,6 @@
+{
+  "name": "PayPulse AI",
+  "description": "AI-powered digital payments, merchant acceptance intelligence, and multilingual customer engagement platform.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
